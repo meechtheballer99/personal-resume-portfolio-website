@@ -379,95 +379,166 @@
   <p>October 2023 - Present</p>
   <ul>
     <li>
-      Maintain several SharePoint sites, including technical documentation,
-      internal end-user documentation, and external user documentation.
+      Architected and executed a large-scale migration of a distributed OpenShift
+      application and associated data workloads from a legacy GCP 1.0 cluster to
+      a new GCP 2.0 OpenShift environment, integrating Kyverno policy
+      enforcement, GitOps deployment workflows, and infrastructure reliability
+      improvements.
     </li>
+
     <li>
-      Create vision models with YOLOv3 for vision system deployments across Ford
-      plants globally.
+      Architected and executed k8s-native package (cron job) for backing up PVC storage of our application to GCP GCS storage.
+      This includes all of the networking, the python scripting and containerization of the python workload
+      into container registry, to be pulled and deployed and orchestrated by k8s Kustomize build of my declarative code (yaml) in a git repo, sycned up with ArgoCD application.
     </li>
+
     <li>
-      Collaborate with third-party/partner companies, such as IBM, to maintain
-      the distributed application that the vision application relies on.
+      Designed and developed Kubernetes-native Python automation tooling to
+      orchestrate PVC data migrations, cluster cleanup operations, custom
+      resource management, deployment validation, and operational reconciliation
+      using the OpenShift oc CLI and ArgoCD-managed workflows.
     </li>
+
+
     <li>
-      Assist in updating and testing both server-side and edge devices for the
-      vision application.
+      Engineered and maintained scalable GitOps architectures using ArgoCD,
+      Kustomize, and Infrastructure-as-Code principles to manage dozens of
+      distributed application components, operators, HPAs, PDBs, ConfigMaps, and
+      environment-specific deployments across Kubernetes namespaces.
     </li>
+
     <li>
-      Use a ticket system in conjunction with team documentation to manage
-      update schedules for iOS devices and various back-end components of the
-      application.
+      Developed rollback and upgrade orchestration frameworks for complex
+      multi-component distributed application deployments, including rehearsal
+      testing, deployment verification, execution planning, and automated
+      recovery strategies to ensure successful production migration with minimal
+      downtime.
     </li>
+
     <li>
-      Support the server-side application and work with DevOps teams to maintain
+      Built advanced Grafana observability dashboards and monitoring systems for
+      Kubernetes cluster health, resource utilization, deployment reliability,
+      and workload performance analysis across distributed OpenShift
+      environments. This includes creation of Python automation tools to speed up and help with maintainabiulity of creation of Grafana Dashboards.
+    </li>
+
+    <li>
+      Support the server-side application and work with cluster-level DevOps admin teams to maintain
       an OpenShift (Kubernetes) application, including upgrading operators,
       config maps, and using GitHub.
     </li>
+
     <li>
       Leverage Infrastructure as Code and CI/CD pipelines to automate updates in
       the Kubernetes cluster environment.
     </li>
+
     <li>
       Write custom Python and bash scripts to automate tasks, reducing manual
       labor and improving efficiency for the team. This includes tasks like
       post-upgrade testing and document/database updates.
     </li>
-    <li>Develop vision models for complex and special use cases.</li>
-    <li>Manage hardware inventory and deployment for various projects.</li>
-    <li>
-      Create technical documentation, tutorials, and visual diagrams using Miro,
-      PowerPoint, Markdown, video, and other tools.
-    </li>
-    <li>
-      Design network and software flow architecture diagrams of the application,
-      from high-level overviews to granular details.
-    </li>
-    <li>
-      Deploy a Grafana instance using Docker (Podman) to monitor the Kubernetes
-      cluster, successfully deploying it in the environment.
-    </li>
-    <li>
-      Develop and maintain the architecture for using the open-source VaultOS
-      application to store and manage secrets for the application.
-    </li>
-    <li>
-      Demonstrate excellent documentation management skills for all technical
-      and troubleshooting activities.
-    </li>
+
     <li>
       Created an entire full-fledged framework - including development of Python
-      modules and creation of a Python Virtual Enviroment to host my Python
+      modules and creation of a Python Virtual Environment to host my Python
       framework - for a suite of vision tools that interact with APIs from our
-      vision application backened, including GCP storage, PVC storage, and
+      vision application backend, including GCP storage, PVC storage, and
       MongoDB-stored image metadata. I designed a modular approach which wrapped
       API calls into the context of our environment, giving flexibility to use
       modules directly, or to use the framework to create other scripts that
-      adhear to our environment. This enabled rapid development for any
+      adhere to our environment. This enabled rapid development for any
       vision-related data tied to our application for scripting out lightweight
       applications on the fly, benefiting technical leads and our customers
       alike.
     </li>
+
     <li>
-      Created an entire full-fleged modular python program - including
-      development of Python modules and creation of a Python Virtual Enviroment
+      Created an entire full-fledged modular Python program - including
+      development of Python modules and creation of a Python Virtual Environment
       to host my Python framework - to diagnose, troubleshoot, diagram, document
       (including version control), and setup for our vision system across all of
       Ford globally, which includes hundreds of deployments, to make the
       deployment of our application scalable and manageable, taking
-      troubleshoot, setup, and documentation time from hours and days to mere
-      seconds. The modularity of my program is at a complex systems-level
-      thinking, and enables the suite of tools to be used as stand alone and as
-      a conglomerate tool. Components involved include: and API that interacts
-      with MongoDB to fetch metadata, GCP/PVC Storage, and MQTT data from
-      various sources, all of which were cross compiled and analyzed into useful
-      setup, diagnostic, and diagrammed (yes, I created a graph module using
-      Pyvis library) results. There is also a web-scraping component using the
-      Selenium Web Driver python library, which I used to create an entire
-      framework for my team to use to build web scrapers within a specific web
-      application in the Ford environment, reducing the manual effort needed to
-      download and import results into our vision systems diagnostic and setup
-      program.
+      troubleshooting, setup, and documentation time from hours and days to mere
+      seconds.
+    </li>
+
+    <li>
+      The modularity of my program is at a complex systems-level thinking, and
+      enables the suite of tools to be used as stand alone and as a conglomerate
+      tool. Components involved include: an API that interacts with MongoDB to
+      fetch metadata, GCP/PVC Storage, and MQTT data from various sources, all
+      of which were cross compiled and analyzed into useful setup, diagnostic,
+      and diagrammed (yes, I created a graph module using the Pyvis library)
+      results.
+    </li>
+
+    <li>
+      There is also a web-scraping component using the Selenium Web Driver
+      Python library, which I used to create an entire framework for my team to
+      use to build web scrapers within a specific web application in the Ford
+      environment, reducing the manual effort needed to download and import
+      results into our vision systems diagnostic and setup program.
+    </li>
+
+    <li>
+      Deploy a Grafana instance using Docker (Podman) to monitor the Kubernetes
+      cluster, successfully deploying it in the environment.
+    </li>
+
+    <li>
+      Develop and maintain the architecture for using the open-source VaultOS
+      application to store and manage secrets for the application.
+    </li>
+
+    <li>
+      Create vision models with YOLOv3 for vision system deployments across Ford
+      plants globally.
+    </li>
+
+    <li>
+      Collaborate with third-party/partner companies, such as IBM, to maintain
+      the distributed application that the vision application relies on.
+    </li>
+
+    <li>
+      Assist in updating and testing both server-side and edge devices for the
+      vision application.
+    </li>
+
+    <li>
+      Develop vision models for complex and special use cases.
+    </li>
+
+    <li>
+      Design network and software flow architecture diagrams of the application,
+      from high-level overviews to granular details.
+    </li>
+
+    <li>
+      Create technical documentation, tutorials, and visual diagrams using Miro,
+      PowerPoint, Markdown, video, and other tools.
+    </li>
+
+    <li>
+      Demonstrate excellent documentation management skills for all technical and
+      troubleshooting activities.
+    </li>
+
+    <li>
+      Maintain several SharePoint sites, including technical documentation,
+      internal end-user documentation, and external user documentation.
+    </li>
+
+    <li>
+      Use a ticket system in conjunction with team documentation to manage update
+      schedules for iOS devices and various back-end components of the
+      application.
+    </li>
+
+    <li>
+      Manage hardware inventory and deployment for various projects.
     </li>
   </ul>
   <h3>
