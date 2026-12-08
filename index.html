@@ -3,6 +3,7 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Demetrius E. Johnson - Résumé</title>
 
     <!-- GLOBAL STYLES ─────────────────────────────────────────── -->
@@ -137,17 +138,32 @@
 
       /* Custom chevron indicators */
       details.section summary::after {
-        content: "Click Here to Open This Collapsable Section ▸";
+        content: "Expand section ▸";
         margin-left: 8px;
         font-size: 0.9em;
         vertical-align: middle;
       }
-      details.section[open] summary::after { content: "Click Here to Close This Collapsable Section ▾"; }
+      details.section[open] summary::after { content: "Collapse section ▾"; }
+
+      /* Improve readability within alternating section palettes. */
+      .section { line-height: 1.55; overflow-wrap: anywhere; }
+      .section h2 { color: inherit; border-color: currentColor; }
+      .section a { color: inherit; text-decoration: underline; }
+      .section h3 { margin-top: 1.25em; margin-bottom: .4em; }
+      .section summary:focus-visible, .sidenav a:focus-visible {
+        outline: 3px solid currentColor; outline-offset: 4px;
+      }
+      .layout { grid-template-columns: var(--side-width) minmax(0, 1fr); }
+      .container { min-width: 0; }
+      .sidenav { max-height: calc(100vh - 72px); overflow-y: auto; }
+      @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
       /* Small screens: stack layout */
       @media (max-width: 820px) {
         .layout { grid-template-columns: 1fr; }
-        .sidenav { position: static; order: -1; }
+        .sidenav { position: static; order: -1; max-height: none; }
+        body { padding: 12px; }
+        .container, .section { padding: 14px; }
       }
     </style>
   </head>
@@ -161,8 +177,9 @@
   <ul>
   <li><a href="#header">Personal Contact</a></li>
   <li><a href="#personal-statement">Personal Statement</a></li>
+  <li><a href="#agentic-ai">Agentic AI &amp; Intelligent Assistants</a></li>
   <li><a href="#technical-skills">Technical Skills</a></li>
-  <li><a href="#home-lab-and-smart-home-setup">Home Lab and Smart Home Setup</a></li>
+  <li><a href="#home-lab-and-smart-home-setup">Advanced AI &amp; Cross-Platform Research Laboratory</a></li>
   <li><a href="#employment-history">Employment History</a></li>
   <li><a href="#certifications-and-achievements">Certifications and Achievements</a></li>
   <li><a href="#education">Education</a></li>
@@ -194,186 +211,214 @@
       color: #111;
     }
   </style>
+
   <h2>Personal Statement</h2>
   <p>
     I am an IT enthusiast seeking to help develop the
     <strong>computer science</strong> field and
-    <strong>LOVE</strong> programming. It is for this reason I maintain a highly
-    sophsiticated, up-to-date Home Research Lab. I started in technology at a
-    young age through my natural draw and <em>love</em> for computers and
-    computer network technology and how the internet works. My father and mother
-    constantly exposed to me the latest technology of the time, and I became the
-    at-home onsite computer technician. That is why I modded computer games like
-    the infamous building block game <em>Minecraft</em> and <em>Halo</em> when I
-    was 11 years old in junior high, and eventually studied over two summers to
-    obtain the Cisco Certified Network Associate certification (CCNA) as a
-    junior in high school, thanks in great part to my encouraging older brother
-    who is a Network Engineer. If there were only a few defining characteristics
-    you will remember of me, it is that I am a <strong>deep thinker</strong>,
-    and very <strong>studious</strong> and <strong>observant</strong> at all
-    times. I live and breathe <strong>scientific thinking</strong>, from
+    <strong>LOVE</strong>
+    <a href="#programming-projects">programming</a>.
+    It is for this reason I maintain a highly sophisticated, up-to-date
+    <a href="#home-lab-and-smart-home-setup">
+      <strong>Home Research Lab</strong>
+    </a>.
+
+    I started in technology at a young age through my natural draw and
+    <em>love</em> for computers and computer network technology and how the
+    internet works. My father and mother constantly exposed me to the latest
+    technology of the time, and I became the at-home onsite computer
+    technician.
+
+    That is why I modded computer games like the infamous building block
+    game <em>Minecraft</em> and <em>Halo</em> when I was 11 years old in
+    junior high, and eventually studied over two summers to obtain the
+    <a
+      href="https://www.credly.com/badges/9ebd4c50-300a-4d27-87e2-7d69920c3d42/public_url"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      Cisco Certified Network Associate certification (CCNA)
+    </a>
+    as a junior in high school, thanks in great part to my encouraging
+    older brother who is a Network Engineer.
+  </p>
+
+  <p>
+    If there were only a few defining characteristics you will remember
+    of me, it is that I am a <strong>deep thinker</strong>, and very
+    <strong>studious</strong> and <strong>observant</strong> at all times.
+
+    I live and breathe <strong>scientific thinking</strong>, from
     <em>mathematics</em>, <em>economics</em>, <em>physics</em>,
-    <em>genetics</em>, <strong>computer science</strong> — down to the very
-    <strong>psychology</strong> of how we think, learn, and communicate in this
+    <em>genetics</em>,
+    <a href="#technical-skills">
+      <strong>computer science</strong>
+    </a>
+    — down to the very <strong>psychology</strong> of how we think,
+    learn, and communicate in this
     <em>intertwined, complex system</em> governed by the
     <strong>Laws of Creation</strong>, which is the frontier of
-    <strong>Cybernetics</strong> and <strong>Artificial Intelligence</strong>. I
-    believe that, in essence, there is truly <em>nothing artificial</em> about
-    Artificial Intelligence at all. By the very sophisticated nature of the
-    universe, there is <strong>no such thing</strong> as intelligence that is
-    artificial! There is only <strong><em>real</em> intelligence</strong>. And
-    that intelligence is built into the very fabric of the Universe. Only we
-    must continue to <strong><em>discover</em></strong> it, and
-    <strong><em>harness</em></strong> it, as God has planned for us as stewarts
-    over His Creation.
+    <strong>Cybernetics</strong> and
+    <strong>Artificial Intelligence</strong>.
+
+    I believe that, in essence, there is truly
+    <em>nothing artificial</em> about Artificial Intelligence at all.
+    By the very sophisticated nature of the universe, there is
+    <strong>no such thing</strong> as intelligence that is artificial!
+    There is only <strong><em>real</em> intelligence</strong>.
+    And that intelligence is built into the very fabric of the Universe.
+    Only we must continue to <strong><em>discover</em></strong> it, and
+    <strong><em>harness</em></strong> it, as God has planned for us as
+    stewards over His Creation.
   </p>
+
+  <p>
+    Today, this same intellectual curiosity drives my
+    <a href="#employment-history">
+      professional engineering work
+    </a>,
+    <a href="#programming-projects">
+      software development projects
+    </a>,
+    and independent research into artificial intelligence, intelligent
+    assistants, distributed systems, and the integration of hardware
+    and software across multiple computing architectures.
+  </p>
+
+  <p>
+    <strong>Explore my work and research:</strong>
+  </p>
+
+  <ul>
+    <li>
+      <a href="#home-lab-and-smart-home-setup">
+        Advanced AI &amp; Cross-Platform Research Laboratory
+      </a>
+    </li>
+    <li>
+      <a href="#technical-skills">
+        Technical Skills &amp; Engineering Competencies
+      </a>
+    </li>
+    <li>
+      <a href="#employment-history">
+        Professional Engineering Experience
+      </a>
+    </li>
+    <li>
+      <a href="#certifications-and-achievements">
+        Certifications, Achievements &amp; MAIVS Media Coverage
+      </a>
+    </li>
+    <li>
+      <a href="#programming-projects">
+        Programming Projects &amp; Applied Research
+      </a>
+    </li>
+    <li>
+      <a
+        href="https://ieeexplore.ieee.org/document/10210862"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        My Published IEEE Research in Vision Systems and Edge Computing
+      </a>
+    </li>
+  </ul>
 </div>
 
-<details  class="section" id="technical-skills">
-  <style>
-    #technical-skills {
-      background: #e0eaff;
-      color: #111;
-    }
-    #technical-skills ul {
-      column-count: 2;
-    }
-  </style>
+<details  class="section" id="agentic-ai" open>
+  <summary><h2>Intelligent Assistants &amp; Agent Harness Engineering</h2></summary>
+  <h3>A longstanding interest in voice-driven computing</h3>
+  <p>My interest in intelligent assistants began approximately a decade ago, before the widespread adoption of generative AI and large language models (LLMs). As a longtime advanced user of Amazon Alexa, I have explored voice-driven control and automation extensively. I have long envisioned building a voice assistant that can control devices, interact with applications, and complete complex workflows through natural language.</p>
+  <p>Modern LLMs and agentic AI bring that vision closer to reality. I am interested in the engineering that connects conversational intelligence to reliable action: the software harness around a model, the interfaces through which it interacts with tools, and the safeguards and validation required to make those interactions dependable.</p>
+  <h3>Current independent development and experimentation</h3>
+  <ul>
+    <li>Developing and testing AI agent harnesses across multiple operating systems and hardware/software ecosystems, with Apple as my preferred development platform.</li>
+    <li>Using my research laboratory for local LLM experimentation, vision-system development, and GPU and Apple Neural Engine performance testing.</li>
+    <li>Exploring natural-language interfaces for application control, smart-home automation, and multistep workflow execution.</li>
+    <li>Applying modular programming, API integration, prompt engineering, and automation framework design to AI-assisted software development.</li>
+  </ul>
+  <h3>Research directions</h3>
+  <p>My areas of interest include agent execution loops, tool interfaces, context and session management, concurrency, permission-aware actions, evaluation and tracing, and resource-efficient on-device inference. These are research directions rather than claims that every component has already been implemented in a production agent runtime.</p>
+  <p>My professional experience designing modular Python frameworks, diagnostic tooling, deployment validation, and secure infrastructure, together with my C/C++ systems programming projects, provides a foundation for this work. See my <a href="#employment-history">enterprise engineering experience</a> and <a href="#systems-programming-projects">selected systems programming projects</a>.</p>
+</details>
+
+<details  class="section" id="technical-skills" open>
   <summary><h2>Technical Skills</h2></summary>
+  <h3>AI, Agentic Systems &amp; Cross-Platform Development</h3>
   <ul>
-    <li>
-      Computer Networking and Disk Processes: Cisco IOS, Routing and Switching,
-      TCP/IPv4/IPv6, VPN; Layer 2 (Spanning Tree Protocol) and Layer 3 (RIP,
-      EIGRP) network protocols; security including public-private key encryption
-      and certificate management; extensive experience with disk partitioning
-      and file system processes/structure; digital forensics using the Kali
-      Linux distribution for data recovery and disk analysis (Autopsy, ddrescue,
-      and other tools); DHCP, DNS, and Wireless Mesh Networks.
-    </li>
-    <li>
-      Programming: Microsoft MASM Assembly (x86), C++, Python, Bash scripting,
-      YAML configuration for Docker and Kubernetes, Fundamentals of HTML, Web
-      Scraping; extensive experience with multithreading including using C++ and
-      Python threads libraries.
-    </li>
-    <li>
-      Containerization: Docker, Kubernetes/OpenShift, Infrastructure as Code
-      (IaC) including integration with CI/CD pipelines (Tekton/ArgoCD), NGINX
-      Reverse Proxy Setup.
-    </li>
-    <li>
-      Operating Systems: Windows 10/11, Linux-based OSes (Ubuntu, CentOS, Kali
-      Linux), and MacOS (I can setup and program in and for any operating system
-      environment), WSL2, Windows Hyper-V (for home lab management of Windows
-      machines), VirtualBox (hyperviser used for my home lab to run kubernetes
-      nodes and other services on Linux), extensive experience with Android and
-      iOS.
-    </li>
-    <li>
-      DevOps Tools: Git protocol tools such as GitLab (home-lab instance) and
-      GitHub; monitoring tools such as Grafana (using Prometheus datasource to
-      monitor a kubernetes cluster resources).
-    </li>
-    <li>
-      AI/ML, Data pipelines including scraping, analysis and configuration:
-      OpenCV and pandas Python librarys; experience with python web scraping
-      libraries including Beautiful Soup and Selenium web driver; extensive
-      knowledge of training and fine tuning YOLOv3 models for vision systems
-      deployments, Custom Vision Models with customary pipeline logic, extensive
-      use and foundational, ground-level knowledge of Large Language Models
-      (LLMs) and neural networks in general, including probability distribution
-      and thus
-      <strong><em>mastery in prompt engineering</em></strong> for speeding up
-      programming and scripting workflows, including creation of prompt
-      frameworks to build highly complex, modularized programs and programming
-      frameworks, as well as training and fine tuning AI models.
-    </li>
-    <li>
-      Robotics and Embedded Systems Programming: Familiarity programming robotic arm systems, including using Arduino IDE to deploy code to a microcontroller of a 6-servor robot that I built, and I completed the entire online course training for Faunic 6-joint robot arm, including developing a simulation program that involved deploying assembly code for jogging a robot in various jog frames in a simulation for an egg-cracking robot program.
-    </li>
-    <li>
-      Cloud &amp; Virtualization: Virtual Machines, Server and Edge Device
-      Management (Intune, Azure, FIM group management), Containerized and
-      Distributed Applications.
-    </li>
-    <li>
-      Automation and Framework Building: Python and Bash scripting for task
-      automation, System Monitoring (Grafana, VaultOS). Ability to create
-      frameworks, including using programming languages ("programming for the
-      programmer"), atop which enables and automates the process of building
-      future programs and scripts under a common, easy, and maintainable
-      standard that encapsualtes and keeps complexity in check.
-    </li>
-    <li>
-      Office Tools: MS Office 365, MS Project, SharePoint (including page
-      creation and entire site management), Technical Documentation Tools
-      including Markdown format, Miro/LucidChart, PowerPoint; Use of Rally and
-      Jira to track projects and team workflows.
-    </li>
-    <li>
-      Smart Home Technologies: Home Assistant, IoT Sensor Integration,
-      Automation Scripting (currently working on integrations with NodeRed and
-      N8N).
-    </li>
+    <li><strong>AI and machine learning:</strong> YOLOv3 training and fine-tuning, computer vision, OpenCV, custom vision-model pipelines, neural network and LLM fundamentals, prompt engineering and reusable prompt frameworks.</li>
+    <li><strong>Agentic AI:</strong> Independent AI agent harness development and testing, local LLM experimentation, AI-assisted programming, and research into voice-driven workflow orchestration.</li>
+    <li><strong>Apple platforms:</strong> macOS development and administration; iOS and iPadOS development and testing; Apple Silicon; GPU and Apple Neural Engine performance testing.</li>
+    <li><strong>Heterogeneous computing:</strong> Apple Silicon, NVIDIA DGX Spark, AMD Strix Halo; cross-platform AI workload development, testing, and comparative performance experimentation.</li>
+    <li><strong>Operating systems:</strong> macOS, iOS, iPadOS, Windows 10/11, Android, and Linux (Ubuntu, CentOS, Kali Linux); WSL2, Hyper-V and VirtualBox.</li>
+  </ul>
+  <h3>Software &amp; Systems Engineering</h3>
+  <ul>
+    <li><strong>Programming:</strong> Python, C++, C (systems programming coursework), Bash, R, Microsoft MASM assembly (x86), YAML, HTML fundamentals; modular frameworks, object-oriented programming, API integration, and reusable tooling.</li>
+    <li><strong>Concurrency and operating systems:</strong> C++ and Python threading; academic C/POSIX threads, semaphores, mutexes, condition variables, synchronization, xv6 system calls and CPU scheduling; C++ dynamic memory management and socket programming.</li>
+    <li><strong>Data engineering and automation:</strong> pandas, Beautiful Soup, Selenium WebDriver, Python virtual environments and modules, web scraping, data processing and validation.</li>
+    <li><strong>Robotics and embedded systems:</strong> Arduino IDE, six-servo robotic arm development, FANUC robot-arm training and simulated robot motion programming; IoT sensor integration.</li>
+  </ul>
+  <h3>Cloud-Native Platforms, DevOps &amp; Reliability</h3>
+  <ul>
+    <li><strong>Platform engineering:</strong> Kubernetes/OpenShift, Docker/Podman, GitOps, ArgoCD, Kustomize, Kyverno, OpenShift oc CLI, distributed application operations and deployment orchestration.</li>
+    <li><strong>CI/CD and infrastructure:</strong> Tekton pipeline ownership, Pipelines as Code (PaC), Terraform, Infrastructure as Code (IaC), GitHub, GitLab, automated upgrades, rollback and deployment verification.</li>
+    <li><strong>Cloud and data services:</strong> Google Cloud Platform (GCP), Google Cloud Storage, Microsoft Azure, MongoDB, Microsoft SQL Server (MSSQL), PVC storage, MQTT, Intune, FIM group management, server and edge-device management.</li>
+    <li><strong>Observability:</strong> Grafana, Prometheus data sources, resource utilization analysis, operational diagnostics, monitoring and dashboard automation.</li>
+    <li><strong>Security:</strong> Kubernetes/OpenShift RBAC (roles, role bindings, cluster roles and service accounts); application authorization, user permissions, Linux file ownership and permissions; secrets management (VaultOS, Google Cloud Secret Manager); SELinux fundamentals and mandatory access control; certificate management and public/private-key encryption.</li>
+  </ul>
+  <h3>Networking, Infrastructure &amp; Collaboration</h3>
+  <ul>
+    <li><strong>Networking:</strong> CCNA, Cisco IOS, routing and switching, TCP/IPv4/IPv6, VPN, STP, RIP, EIGRP, DNS, DHCP, wireless mesh networks and NGINX reverse proxies.</li>
+    <li><strong>Storage and forensics:</strong> Disk partitioning, filesystem structure, backup and recovery, Kali Linux, Autopsy and ddrescue.</li>
+    <li><strong>Smart-home systems:</strong> Home Assistant, Amazon Alexa, IoT sensors and automation scripting; exploration of Node-RED and n8n integrations.</li>
+    <li><strong>Collaboration and documentation:</strong> Microsoft 365, MS Project, SharePoint, Markdown, Miro, Lucidchart, PowerPoint, Jira and Rally.</li>
   </ul>
 </details>
 
-<details  class="section" id="home-lab-and-smart-home-setup">
-  <summary><h2>Home Lab and Smart Home Setup</h2></summary>
-  <p>
-    I have developed an advanced home lab setup comprising 15 desktops running
-    Windows, with Hyper-V or WSL2 running Linux to manage containerized
-    applications within my home network. My infrastructure includes the
-    following components:
-  </p>
+<details  class="section" id="home-lab-and-smart-home-setup" open>
+  <summary><h2>Advanced AI &amp; Cross-Platform Research Laboratory</h2></summary>
+  <p>I maintain a state-of-the-art independent home research laboratory for software engineering, agent harness development, computer vision, AI workload experimentation, and infrastructure research. Its heterogeneous architecture provides a practical environment for developing and testing software across operating systems, processor architectures, accelerators, and vendor-specific software stacks.</p>
+  <h3>Apple — preferred development ecosystem</h3>
+  <p>Apple is my primary platform of choice for computing and development. I value its hardware and software quality, reliability, and integrated system design. My Apple environment supports development and testing on desktop and mobile devices, including GPU and Apple Neural Engine performance experimentation.</p>
   <ul>
-    <li>NGINX Reverse Proxy server to manage web traffic across my network</li>
-    <li>GitLab server for version control and CI/CD pipelines</li>
-    <li>Plex Media Server for streaming media across my devices</li>
-    <li>DHCP and DNS servers to manage local network resources</li>
-    <li>
-      Distributed access points and PoE devices to extend network coverage
-      throughout my home
-    </li>
-    <li>
-      Ethernet over power adapters to extend wired connectivity to distant areas
-    </li>
-    <li>
-      Custom-designed backup power strategy protecting all electronic devices,
-      with over 24 hours of power during blackouts, including my refrigerator
-      units
-    </li>
-    <li>
-      Home Assistant setup for smart home automation, integrating IoT sensors
-      for monitoring and controlling various components of my home
-    </li>
-    <li>
-      Multiple RAID servers running a custom-designed backup strategy for data
-      redundancy and protection
-    </li>
-    <li>
-      Custom-built AI server used to run Large Language Models (LLMs) locally,
-      leveraging the power of my home lab for AI research and experimentation
-    </li>
-    <li>
-      Multiple Kuberentes clusters, including my newest addtion: a kubernetes
-      test lab cluster with 4 nodes comprised of HP Elite 600G4 Tower Desktops,
-      where each node contains a 6-core-12-thread processor, 32GB of RAM, 2 TB
-      of ssd/nvme storage, Windows 11 Pro (will manage the nodes with Hyper-V
-      but install WSL/VirtualBox to run a Linux virtual machine to add to
-      kubernetes cluster)
-    </li>
-    <li>
-      Kali Linux Digital Forensics lab, equipped with: a 20TB workstation
-      including 10TB of SSD/NVME storage for running Kali Linux and quickly
-      cloning, analyzing, and recovering large disks; every kind of external
-      drive connection needed to recover or clone disks using hardware or
-      software cloning device (NVME, Sata, floppy disks even!)
-    </li>
+    <li>Mac Studio with M5 Max — Apple Silicon desktop development and AI experimentation.</li>
+    <li>MacBook Neo — portable macOS development and testing.</li>
+    <li>iPads and iPhones — iPadOS and iOS development, device testing and validation.</li>
   </ul>
+  <h3>NVIDIA and AMD — complementary AI research platforms</h3>
+  <ul>
+    <li><strong>2 × NVIDIA DGX Spark:</strong> NVIDIA hardware/software ecosystem for AI workload development and local inference experimentation.</li>
+    <li><strong>2 × AMD Strix Halo systems:</strong> AMD hardware/software ecosystem for AI development and comparative cross-platform experimentation.</li>
+    <li><strong>Custom-built AI server:</strong> Local LLM execution and experimentation.</li>
+  </ul>
+  <h3>Operating system coverage</h3>
+  <p><strong>macOS, iOS, iPadOS, Linux, Windows, and Android.</strong> My lab supports desktop, mobile, server, and virtualized environments, allowing me to investigate portability, hardware acceleration, software compatibility, and resource constraints rather than relying on a single hardware or operating-system stack.</p>
+  <h3>Research and development use cases</h3>
+  <ul>
+    <li>AI agent harness development and cross-platform testing.</li>
+    <li>Local LLM experimentation, computer vision and vision-system development.</li>
+    <li>GPU and Apple Neural Engine performance testing and comparative AI workload evaluation.</li>
+    <li>Cloud-native application development, container orchestration, infrastructure automation and reliability testing.</li>
+    <li>Voice-driven automation and smart-home workflows using Alexa and Home Assistant; see <a href="#agentic-ai">Intelligent Assistants &amp; Agent Harness Engineering</a>.</li>
+  </ul>
+  <h3>Supporting infrastructure and established lab capabilities</h3>
+  <p>My lab has grown from a Windows/Linux desktop and virtualization environment into a multi-ecosystem research platform. Established infrastructure includes:</p>
+  <ul>
+    <li>Windows desktops with Hyper-V, WSL2 and Linux virtual machines for containerized applications; the earlier documented inventory comprised 15 desktops.</li>
+    <li>Multiple Kubernetes clusters, including a four-node test-cluster design using HP Elite 600 G4 desktops, each with a 6-core/12-thread processor, 32 GB RAM and 2 TB SSD/NVMe storage.</li>
+    <li>Self-hosted GitLab for version control and CI/CD; NGINX reverse proxy; DHCP and DNS services; Plex media services.</li>
+    <li>Distributed access points, PoE devices and Ethernet-over-power connectivity.</li>
+    <li>Multiple RAID servers, custom backup and redundancy strategies, and a backup power design previously documented as providing over 24 hours of power during blackouts.</li>
+    <li>Home Assistant and IoT sensor integration for monitoring and controlling home systems.</li>
+    <li>Kali Linux digital-forensics lab, including a 20 TB workstation with 10 TB of SSD/NVMe storage and interfaces for disk cloning, analysis and recovery.</li>
+  </ul>
+  <p>The lab's value is not simply its hardware inventory: it is the ability to develop, test, and compare software across distinct computing ecosystems. Project-specific benchmarks and implementation details can be documented as research results become available.</p>
 </details>
 
-<details  class="section" id="employment-history">
+<details  class="section" id="employment-history" open>
   <summary><h2>Employment History</h2></summary>
   <h3>Ford Motor Company - AI Vision Systems Software Engineer</h3>
   <p>October 2023 - Present</p>
@@ -387,9 +432,10 @@
     </li>
 
     <li>
-      Architected and executed k8s-native package (cron job) for backing up PVC storage of our application to GCP GCS storage.
-      This includes all of the networking, the python scripting and containerization of the python workload
-      into container registry, to be pulled and deployed and orchestrated by k8s Kustomize build of my declarative code (yaml) in a git repo, sycned up with ArgoCD application.
+      Architected and implemented a Kubernetes-native CronJob to back up application
+      PVC storage to Google Cloud Storage (GCS). Designed the networking and Python
+      backup logic, containerized the workload and published it to a container
+      registry, and managed declarative deployment through Kustomize and ArgoCD.
     </li>
 
     <li>
@@ -419,7 +465,7 @@
       Built advanced Grafana observability dashboards and monitoring systems for
       Kubernetes cluster health, resource utilization, deployment reliability,
       and workload performance analysis across distributed OpenShift
-      environments. This includes creation of Python automation tools to speed up and help with maintainabiulity of creation of Grafana Dashboards.
+      environments. This includes creation of Python automation tools to speed up and help with maintainability of creation of Grafana Dashboards.
     </li>
 
     <li>
@@ -429,8 +475,14 @@
     </li>
 
     <li>
-      Leverage Infrastructure as Code and CI/CD pipelines to automate updates in
-      the Kubernetes cluster environment.
+      Own and manage Tekton CI/CD pipelines for application infrastructure using
+      Pipelines as Code (PaC), executing Terraform workflows to manage Google
+      Cloud Platform (GCP), MongoDB, and Microsoft SQL Server (MSSQL) infrastructure.
+    </li>
+    <li>
+      Manage role-based access control (RBAC) across Kubernetes/OpenShift deployments
+      and application environments, including access to Kubernetes resources,
+      application-level user permissions, and Linux filesystem ownership and permissions.
     </li>
 
     <li>
@@ -488,8 +540,9 @@
     </li>
 
     <li>
-      Develop and maintain the architecture for using the open-source VaultOS
-      application to store and manage secrets for the application.
+      Develop and maintain application secrets management architecture using
+      VaultOS and Google Cloud Secret Manager to securely store and manage
+      sensitive configuration and credentials.
     </li>
 
     <li>
@@ -656,7 +709,7 @@
     <li>
       2023-Present: Tech Lead, Mobile Artificial Intelligence Vision System (MAIVS) deployed at Ford - 
       Led the development and deployment of Ford’s AI-powered vision system used in quality control and production.
-      Featured in numerous press releases and receiving the Henry Ford Technology Award several consecutive years; here are a few press releases:
+      MAIVS has received recognition, including the Henry Ford Technology Award. Selected public reporting, conference material and partner publications are listed below:
       <ul>
         <li>
           <a
@@ -715,6 +768,61 @@
           >
         </li>
       </ul>
+      <h3>Additional Technical and Industry Coverage</h3>
+      <ul>
+        <li>
+          <a href="https://www.wardsauto.com/news/how-ford-flags-assembly-line-defects-with-ibms-ai-powered-inspection-tools/822404/" target="_blank" rel="noopener noreferrer">WardsAuto — June 10, 2026: How Ford flags assembly line defects with IBM’s AI-powered inspection tools</a>
+          — Technical reporting on iPhone-based inference, model deployment and inspection scale.
+        </li>
+        <li>
+          <a href="https://china.newsroom.ibm.com/2026-08-20-IBM-AI" target="_blank" rel="noopener noreferrer">IBM China — August 20, 2026: IBM helps Changan Ford build a self-service AI visual inspection platform (Chinese-language partner announcement)</a>
+          — Discusses the Changan Ford MAIVS platform and edge deployment.
+        </li>
+        <li>
+          <a href="https://www.wardsauto.com/news/ford-motor-kentucky-truck-plant-new-focus-on-quality-expedition/805958/" target="_blank" rel="noopener noreferrer">WardsAuto — November 24, 2025: Ford focused on improving quality at its Kentucky Truck Plant</a>
+          — Reports MAIVS deployment at 27 plants globally at the time.
+        </li>
+        <li>
+          <a href="https://techxplore.com/news/2024-09-ford-ai-augmented-reality-3d.html" target="_blank" rel="noopener noreferrer">The Detroit News / Tech Xplore — September 11, 2024: How Ford is using AI, augmented-reality and 3D printing to improve quality</a>
+          — Describes manufacturing inspection use cases.
+        </li>
+        <li>
+          <a href="https://www.assemblymag.com/articles/98685-historic-ford-factory-celebrates-centennial" target="_blank" rel="noopener noreferrer">ASSEMBLY Magazine — August 5, 2024: Historic Ford Factory Celebrates Centennial</a>
+          — Documents MAIVS deployment at Chicago Assembly Plant.
+        </li>
+        <li>
+          <a href="https://www.popsci.com/tech/henry-ford-technology-award-walter-laplante/" target="_blank" rel="noopener noreferrer">Popular Science — June 3, 2024: The father-son duo changing the world of automotive engineering at Ford</a>
+          — Covers MAIVS origins, smartphone-based inspection and the Henry Ford Technology Award.
+        </li>
+      </ul>
+      <h3>Independent Reporting and Industry Challenges</h3>
+      <ul>
+        <li>
+          <a href="https://www.jalopnik.com/2338390/ford-major-quality-control-issues-trying-fix-problem/" target="_blank" rel="noopener noreferrer">Jalopnik — December 7, 2026: Ford’s Major Quality Control Issues Were Linked To 2 Recent Deaths, And It’s Trying To Fix The Problem</a>
+          — Discusses MAIVS in the context of Ford’s quality overhaul; draws on Wall Street Journal reporting.
+        </li>
+        <li>
+          <a href="https://www.wsj.com/business/autos/ford-quality-control-6655bec8" target="_blank" rel="noopener noreferrer">The Wall Street Journal — December 2026: Inside Ford’s Quest to Fix Its Terrible Quality Control Issues</a>
+          — Describes MAIVS as one component of Ford’s wider effort to address manufacturing quality issues.
+        </li>
+        <li>
+          <a href="https://www.businessinsider.com/ford-ceo-ev-assembly-fathom-pickup-2026-10" target="_blank" rel="noopener noreferrer">Business Insider — October 7, 2026: Ford CEO says the next generation of EVs have a trick up their sleeve to help prevent assembly mistakes</a>
+          — Discusses onboard diagnostics alongside existing external quality checks.
+        </li>
+        <li>
+          <a href="https://autos.yahoo.com/safety-and-recalls/articles/ford-files-4-recalls-impact-145621139.html" target="_blank" rel="noopener noreferrer">Detroit Free Press / Yahoo — September 14, 2026: Ford files 4 new recalls that will impact 225,000-plus vehicles</a>
+          — References MAIVS and reports periods when inspection cameras were not continuously used; does not identify a MAIVS software failure.
+        </li>
+        <li>
+          <a href="https://www.businessinsider.com/ford-ai-hiring-veteran-engineers-2026-6" target="_blank" rel="noopener noreferrer">Business Insider — June 25, 2026: Ford says AI alone couldn’t fix its quality problems. It needed to rehire veteran engineers to help.</a>
+          — Explores the complementary roles of human engineering expertise and automated inspection.
+        </li>
+        <li>
+          <a href="https://www.autosafety.org/ford-has-spent-18-months-trying-to-fix-quality-problem-thats-costing-company-billions/" target="_blank" rel="noopener noreferrer">Detroit Free Press / Center for Auto Safety — July 29, 2025: Ford has spent 18 months trying to fix quality problem that’s costing company billions</a>
+          — Consumer safety and broader quality-control context; excerpt and link to original reporting.
+        </li>
+      </ul>
+      <p>These publications describe MAIVS and Ford’s wider quality initiatives. Application-wide results and awards are not individual performance claims; coverage of recalls does not by itself establish a failure of MAIVS.</p>
     </li>
     <li>
       04/15/2023: First Place Winner, Spring 2023 Senior Design 1 Competition -
@@ -760,7 +868,7 @@
   <p>
     <em
       ><strong
-        >Click any project name (blue hyperlinked text) to go to GitHub
+        >Click any linked project name to go to GitHub
         Repository link for the code and report files.<br /><br
       /></strong>
     </em>
@@ -772,6 +880,18 @@
     Below is a categorized sample of major projects with links to public GitHub
     repositories where available.
   </p>
+
+  <h3>Selected Engineering Projects</h3>
+  <p>These completed academic and personal projects demonstrate foundations relevant to AI runtimes, systems software, and cross-platform development. The complete catalog follows below.</p>
+  <ul>
+    <li><a href="#systems-programming-projects"><strong>Operating systems and concurrency (C, xv6, POSIX)</strong></a> — kernel system calls, lottery CPU scheduling, producer-consumer synchronization with semaphores, and condition-variable coordination.</li>
+    <li><a href="#cpp-projects"><strong>C++ memory management and modular design</strong></a> — custom string class with deep copy and dynamic allocation, separate compilation, pointer manipulation, and a multi-CPU scheduling simulation.</li>
+    <li><a href="#networking-projects"><strong>Cross-platform network programming (C/C++)</strong></a> — Linux Berkeley sockets and Windows Winsock client/server software, modular interfaces, error handling, and deployment scripts.</li>
+    <li><a href="#ai-projects"><strong>AI algorithms (C++)</strong></a> — A* search, Markov models, clustering, Bayesian localization, and value iteration.</li>
+    <li><a href="#sky-socket"><strong>Sky Socket: distributed edge computer vision</strong></a> — drone/car collaboration, Python socket communication, OpenCV, and object detection; related IEEE-published research.</li>
+  </ul>
+  <p>For current independent work on Apple platforms and heterogeneous AI systems, see <a href="#agentic-ai">Intelligent Assistants &amp; Agent Harness Engineering</a> and the <a href="#home-lab-and-smart-home-setup">research laboratory</a>.</p>
+
   <h3>Data Science: R Programming Language and R Studio IDE</h3>
   <ul>
     <li>
@@ -919,7 +1039,7 @@
       and menu selection.
     </li>
   </ul>
-  <h3>CIS-200: Computer Science II</h3>
+  <h3 id="cpp-projects">CIS-200: Computer Science II</h3>
   <ul>
     <li>
       <a
@@ -1325,7 +1445,7 @@
       memory; RAM snapshot images, etc.
     </li>
   </ul>
-  <h3>CIS 427: Computer Networks and Distributed Systems</h3>
+  <h3 id="networking-projects">CIS 427: Computer Networks and Distributed Systems</h3>
   <ul>
     <li>
       <a
@@ -1450,7 +1570,7 @@
       hijacking—along with proof-of-concept exploits and safer alternatives.
     </li>
   </ul>
-  <h3>CIS-450: Operating Systems</h3>
+  <h3 id="systems-programming-projects">CIS-450: Operating Systems</h3>
   <ul>
     <li>
       <a
@@ -1525,7 +1645,7 @@
       tools to verify proportional CPU time allocation.
     </li>
   </ul>
-  <h3>CIS-479: Intro to Artificial Intelligence</h3>
+  <h3 id="ai-projects">CIS-479: Intro to Artificial Intelligence</h3>
   <ul>
     <li>
       <a
@@ -1785,5 +1905,25 @@
 <!-- END-SECTIONS -->
       </div>
     </div>
+    <script>
+      // Reveal collapsed sections when navigating to a section or project anchor.
+      function revealAnchor(hash) {
+        if (!hash || hash === "#") return;
+        let target;
+        try { target = document.getElementById(decodeURIComponent(hash.slice(1))); }
+        catch { return; }
+        if (!target) return;
+        for (let node = target; node; node = node.parentElement) {
+          if (node.tagName === "DETAILS") node.open = true;
+        }
+        target.scrollIntoView({ block: "start" });
+      }
+      document.addEventListener("click", (event) => {
+        const link = event.target.closest("a[href^='#']");
+        if (link && link.hash === location.hash) revealAnchor(link.hash);
+      });
+      window.addEventListener("hashchange", () => revealAnchor(location.hash));
+      window.addEventListener("DOMContentLoaded", () => revealAnchor(location.hash));
+    </script>
   </body>
 </html>
